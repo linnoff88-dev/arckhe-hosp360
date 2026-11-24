@@ -1,4 +1,4 @@
-﻿# CRMHosp
+# CRMHosp
 
 Base tecnica inicial do modulo de autoatendimento do paciente.
 
@@ -83,4 +83,4 @@ npm run dev:web
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
