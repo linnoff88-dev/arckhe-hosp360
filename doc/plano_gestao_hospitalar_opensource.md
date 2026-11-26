@@ -1,20 +1,20 @@
-# Plano para Implementação de Sistema Open Source de Gestão Hospitalar
+# Plano para Implementaçêo de Sistema Open Source de Gestêo Hospitalar
 
 ## Resumo Executivo
 
-É possível implementar uma solução open source completa para gestão
+É possível implementar uma soluçêo open source completa para gestêo
 hospitalar com atendimento ao público via chat, consulta de agenda e
-gestão interna. A recomendação arquitetural é separar **o núcleo
+gestêo interna. A recomendaçêo arquitetural é separar **o núcleo
 hospitalar (HIS/EMR)** da **camada de atendimento ao paciente**.
 
-Solução recomendada:
+Soluçêo recomendada:
 
 -   **Core hospitalar:** Bahmni
 -   **Atendimento ao paciente (chat):** Chatwoot
--   **Autenticação e gestão de identidade:** Keycloak
+-   **Autenticaçêo e gestêo de identidade:** Keycloak
 -   **Portal do paciente:** Web app próprio
 -   **Banco de dados:** PostgreSQL
--   **Integração:** APIs REST + padrão FHIR
+-   **Integraçêo:** APIs REST + padrêo FHIR
 
 Essa abordagem permite escalabilidade, interoperabilidade e
 independência tecnológica.
@@ -31,30 +31,30 @@ Funcionalidades desejadas:
 
 -   Chat para atendimento ao paciente
 -   Consulta de agenda médica
--   Solicitação de agendamento
--   Confirmação ou remarcação de consultas
+-   Solicitaçêo de agendamento
+-   Confirmaçêo ou remarcaçêo de consultas
 -   Orientações e dúvidas
 
-## 1.2 Operação clínica
+## 1.2 Operaçêo clínica
 
 A equipe médica e administrativa precisa de:
 
 -   Cadastro de pacientes
 -   Agenda médica
 -   Prontuário eletrônico
--   Prescrição e exames
--   Gestão de internação
--   Gestão de leitos
+-   Prescriçêo e exames
+-   Gestêo de internaçêo
+-   Gestêo de leitos
 -   Farmácia e estoque
 -   Relatórios e faturamento
 
-## 1.3 Gestão e governança
+## 1.3 Gestêo e governança
 
 -   Controle de acesso por perfil
 -   Auditoria de dados
 -   LGPD e segurança
--   Integração com outros sistemas
--   Indicadores de gestão
+-   Integraçêo com outros sistemas
+-   Indicadores de gestêo
 
 ------------------------------------------------------------------------
 
@@ -73,13 +73,13 @@ de portal externo
 Prós: - Forte em prontuário eletrônico - Portal do paciente integrado -
 Agenda avançada
 
-Contras: - Menos robusto para hospital com internação complexa
+Contras: - Menos robusto para hospital com internaçêo complexa
 
 ## GNU Health
 
 Prós: - Forte em saúde pública - Arquitetura robusta
 
-Contras: - Implantação mais complexa - Maior esforço técnico
+Contras: - Implantaçêo mais complexa - Maior esforço técnico
 
 ------------------------------------------------------------------------
 
@@ -93,7 +93,7 @@ Contras: - Implantação mais complexa - Maior esforço técnico
 -   Consulta de agenda
 -   Notificações
 
-## Camada 2 --- Integração
+## Camada 2 --- Integraçêo
 
 -   API Gateway
 -   Serviço de agenda
@@ -124,9 +124,9 @@ Contras: - Implantação mais complexa - Maior esforço técnico
 
 Core Hospitalar: - Bahmni
 
-Comunicação e atendimento: - Chatwoot
+Comunicaçêo e atendimento: - Chatwoot
 
-Autenticação: - Keycloak
+Autenticaçêo: - Keycloak
 
 Backend API: - NodeJS (NestJS) ou Python (FastAPI)
 
@@ -134,7 +134,7 @@ Banco de dados: - PostgreSQL
 
 Infraestrutura: - Docker - Kubernetes (opcional)
 
-Integração: - APIs REST - Padrão FHIR
+Integraçêo: - APIs REST - Padrêo FHIR
 
 ------------------------------------------------------------------------
 
@@ -144,8 +144,8 @@ Integração: - APIs REST - Padrão FHIR
 
 -   Chat no site
 -   Consulta de agenda
--   Solicitação de agendamento
--   Confirmação ou cancelamento
+-   Solicitaçêo de agendamento
+-   Confirmaçêo ou cancelamento
 -   Notificações
 
 ## Interno
@@ -162,15 +162,15 @@ Integração: - APIs REST - Padrão FHIR
 
 Principais riscos:
 
--   Customização excessiva no início
--   Falta de padronização de processos
+-   Customizaçêo excessiva no início
+-   Falta de padronizaçêo de processos
 -   Governança de dados fraca
 -   Perfis de acesso mal definidos
--   Falta de gestão do produto
+-   Falta de gestêo do produto
 
 ------------------------------------------------------------------------
 
-# 7. Plano de Implementação
+# 7. Plano de Implementaçêo
 
 ## Fase 0 --- Descoberta (2--4 semanas)
 
@@ -178,12 +178,12 @@ Principais riscos:
 -   Arquitetura
 -   Backlog do projeto
 
-## Fase 1 --- Fundação Técnica (3--5 semanas)
+## Fase 1 --- Fundaçêo Técnica (3--5 semanas)
 
 -   Infraestrutura
--   Instalação do Bahmni
--   Configuração do banco
--   Autenticação Keycloak
+-   Instalaçêo do Bahmni
+-   Configuraçêo do banco
+-   Autenticaçêo Keycloak
 
 ## Fase 2 --- Agenda e Cadastro (4--6 semanas)
 
@@ -193,19 +193,19 @@ Principais riscos:
 
 ## Fase 3 --- Atendimento via Chat (4--6 semanas)
 
--   Implantação do Chatwoot
+-   Implantaçêo do Chatwoot
 -   Filas de atendimento
--   Integração com agenda
+-   Integraçêo com agenda
 
-## Fase 4 --- Gestão Clínica (6--10 semanas)
+## Fase 4 --- Gestêo Clínica (6--10 semanas)
 
 -   Prontuário eletrônico
 -   Prescrições
--   Solicitação de exames
+-   Solicitaçêo de exames
 
-## Fase 5 --- Expansão Hospitalar (6--12 semanas)
+## Fase 5 --- Expansêo Hospitalar (6--12 semanas)
 
--   Internação
+-   Internaçêo
 -   Leitos
 -   Farmácia
 -   Laboratório
@@ -213,7 +213,7 @@ Principais riscos:
 
 ------------------------------------------------------------------------
 
-# 8. Decisão Recomendada
+# 8. Decisêo Recomendada
 
 Arquitetura final:
 

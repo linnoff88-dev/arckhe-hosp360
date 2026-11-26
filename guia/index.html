@@ -122,14 +122,14 @@
     <div>
       <span class="chip">Base técnica · autoatendimento hospitalar</span>
       <h1>Portal de autoatendimento do paciente, <span class="amb">do zero ao piloto</span></h1>
-      <p class="lead">Hosp360 (nome interno <code>CRMHosp</code>) é a fundação técnica de um sistema de autoatendimento hospitalar: portal Next.js, API NestJS, banco PostgreSQL e Keycloak, todos de pé em minutos via Docker Compose — com um fluxo de agendamento já funcional ponta a ponta.</p>
+      <p class="lead">Hosp360 (nome interno <code>CRMHosp</code>) é a fundaçêo técnica de um sistema de autoatendimento hospitalar: portal Next.js, API NestJS, banco PostgreSQL e Keycloak, todos de pé em minutos via Docker Compose — com um fluxo de agendamento já funcional ponta a ponta.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
         <a class="btn ghost" href="https://github.com/linnoff88-dev/hosp360" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
     <div class="card-preview">
-      <div class="row"><span>Status</span><span>Fase 1 · Fundação técnica</span></div>
+      <div class="row"><span>Status</span><span>Fase 1 · Fundaçêo técnica</span></div>
       <div class="row"><span>Frontend</span><span>Next.js 15 + React 19</span></div>
       <div class="row"><span>Backend</span><span>NestJS 11</span></div>
       <div class="row"><span>Banco</span><span>PostgreSQL 16</span></div>
@@ -141,11 +141,11 @@
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
   <h2>Um monorepo de base para o autoatendimento de um hospital</h2>
-  <p class="sub">Hosp360 não é um hospital "de mentira" com dados reais — é a base técnica (scaffold) da primeira frente de um sistema maior: o módulo em que o paciente consulta agenda, pede horário e acompanha o status, sem depender da recepção pra tudo.</p>
+  <p class="sub">Hosp360 nêo é um hospital "de mentira" com dados reais — é a base técnica (scaffold) da primeira frente de um sistema maior: o módulo em que o paciente consulta agenda, pede horário e acompanha o status, sem depender da recepçêo pra tudo.</p>
   <div class="grid g3">
     <div class="card"><h3>🖥️ Portal do paciente</h3><p>Landing institucional, login estrutural, painel, agendamento, consultas, atendimento, notificações e admin — 8 telas em Next.js, já navegáveis.</p></div>
-    <div class="card"><h3>🔌 API de agendamento</h3><p>NestJS com endpoints reais de especialidades, horários e solicitações de agendamento, com dados em memória e geração de protocolo.</p></div>
-    <div class="card"><h3>🐳 Infra local em um comando</h3><p>Docker Compose sobe PostgreSQL e Keycloak (com seu próprio Postgres) prontos pra integrar autenticação e persistência nas próximas fases.</p></div>
+    <div class="card"><h3>🔌 API de agendamento</h3><p>NestJS com endpoints reais de especialidades, horários e solicitações de agendamento, com dados em memória e geraçêo de protocolo.</p></div>
+    <div class="card"><h3>🐳 Infra local em um comando</h3><p>Docker Compose sobe PostgreSQL e Keycloak (com seu próprio Postgres) prontos pra integrar autenticaçêo e persistência nas próximas fases.</p></div>
   </div>
 </div></section>
 
@@ -166,7 +166,7 @@
     <div class="card"><h3>🌐 apps/web</h3><p>Portal do paciente em Next.js — App Router, páginas estáticas (export).</p></div>
     <div class="card"><h3>⚙️ apps/api</h3><p>API de autoatendimento em NestJS — dados in-memory, sem banco ainda.</p></div>
     <div class="card"><h3>🗄️ PostgreSQL</h3><p>Banco operacional via Docker, previsto pra persistência futura.</p></div>
-    <div class="card"><h3>🔐 Keycloak</h3><p>Servidor de autenticação de pé no Docker, sem integração real ainda.</p></div>
+    <div class="card"><h3>🔐 Keycloak</h3><p>Servidor de autenticaçêo de pé no Docker, sem integraçêo real ainda.</p></div>
   </div>
 </div></section>
 
@@ -175,7 +175,7 @@
   <h2>O que precisa estar instalado</h2>
   <p class="sub">Ambiente de desenvolvimento local, sem serviços externos obrigatórios.</p>
   <div class="grid g3">
-    <div class="card"><h3>Node.js 20+</h3><p>O <code>package.json</code> raiz declara <code>engines.node &gt;= 20.0.0</code>. Workspaces npm (apps/*, packages/*).</p><pre><span class="c"># confirma a versão</span>
+    <div class="card"><h3>Node.js 20+</h3><p>O <code>package.json</code> raiz declara <code>engines.node &gt;= 20.0.0</code>. Workspaces npm (apps/*, packages/*).</p><pre><span class="c"># confirma a versêo</span>
 <span class="k">node -v</span></pre></div>
     <div class="card"><h3>Docker + Docker Compose</h3><p>Sobe PostgreSQL 16 e Keycloak 26.1 localmente — nenhum dos dois precisa ser instalado à parte.</p><pre><span class="c"># confirma o Docker</span>
 <span class="k">docker compose version</span></pre></div>
@@ -215,7 +215,7 @@
 
   <div class="step"><div class="b">5</div><div>
     <h3>Rode a API</h3>
-    <p>NestJS em modo watch, porta padrão <code>3001</code> (variável <code>API_PORT</code>).</p>
+    <p>NestJS em modo watch, porta padrêo <code>3001</code> (variável <code>API_PORT</code>).</p>
 <pre><span class="k">npm run dev:api</span>  <span class="c"># GET /health, /roadmap, /specialties, /slots, POST /appointment-requests</span></pre>
   </div></div>
 
@@ -231,13 +231,13 @@
 <pre><span class="k">open http://localhost:3000/agendamento</span>  <span class="c"># fluxo piloto que já consome a API real</span></pre>
   </div></div>
 
-  <div class="warn">⚠️ Estado atual: os dados da API ficam em memória (arrays no <code>AppService</code>) e reiniciam a cada restart — ainda não há persistência em banco nem autenticação real via Keycloak. É uma base de fundação técnica (Sprint 1 do <code>todo.md</code>), não um sistema em produção.</div>
+  <div class="warn">⚠️ Estado atual: os dados da API ficam em memória (arrays no <code>AppService</code>) e reiniciam a cada restart — ainda nêo há persistência em banco nem autenticaçêo real via Keycloak. É uma base de fundaçêo técnica (Sprint 1 do <code>todo.md</code>), nêo um sistema em produçêo.</div>
 </div></section>
 
 <section id="exemplos"><div class="wrap">
   <span class="chip">Exemplos</span>
   <h2>O que já dá pra ver rodando</h2>
-  <p class="sub">Dois exemplos reais do que existe hoje no código — não são mockups de design, são o comportamento atual do projeto.</p>
+  <p class="sub">Dois exemplos reais do que existe hoje no código — nêo sêo mockups de design, sêo o comportamento atual do projeto.</p>
   <div class="ex">
     <div class="card">
 <pre><span class="c">GET /specialties</span>
@@ -264,9 +264,9 @@
   <span class="chip">Roadmap</span>
   <h2>Para onde o projeto vai</h2>
   <p class="sub">Direto do <code>todo.md</code> e do README do repositório.</p>
-  <div class="phase"><div class="tag">Fase 1</div><div class="d"><strong>Autoatendimento do paciente (em andamento)</strong><span>Portal + API + infra local prontos; faltam autenticação real com Keycloak, cadastro de paciente, persistência em banco, integração com WhatsApp/Telegram, chat via Chatwoot e painel interno.</span></div></div>
-  <div class="phase"><div class="tag">Fase 2</div><div class="d"><strong>Sistema Operacional Hospitalar</strong><span>Ainda não iniciada — prevista no planejamento geral (<code>todo.md</code>), fora do escopo atual.</span></div></div>
-  <div class="phase"><div class="tag">Fase 3</div><div class="d"><strong>Integração e Governança</strong><span>Integração futura com HIS (ex.: Bahmni), laboratório, faturamento e ERP — planejada para depois da fase 1.</span></div></div>
+  <div class="phase"><div class="tag">Fase 1</div><div class="d"><strong>Autoatendimento do paciente (em andamento)</strong><span>Portal + API + infra local prontos; faltam autenticaçêo real com Keycloak, cadastro de paciente, persistência em banco, integraçêo com WhatsApp/Telegram, chat via Chatwoot e painel interno.</span></div></div>
+  <div class="phase"><div class="tag">Fase 2</div><div class="d"><strong>Sistema Operacional Hospitalar</strong><span>Ainda nêo iniciada — prevista no planejamento geral (<code>todo.md</code>), fora do escopo atual.</span></div></div>
+  <div class="phase"><div class="tag">Fase 3</div><div class="d"><strong>Integraçêo e Governança</strong><span>Integraçêo futura com HIS (ex.: Bahmni), laboratório, faturamento e ERP — planejada para depois da fase 1.</span></div></div>
 </div></section>
 
 <footer>
