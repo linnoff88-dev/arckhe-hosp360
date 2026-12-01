@@ -1,3 +1,5 @@
+[![arckhe-hosp360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hosp360/)
+
 # CRMHosp
 
 Base tecnica inicial do modulo de autoatendimento do paciente.
@@ -80,7 +82,3 @@ npm run dev:web
 - integracao com WhatsApp para paciente
 - integracao com Telegram para equipe interna
 - painel interno basico
-
----
-
-Projeto adaptado da comunidade ARCKHÉ TDS - ARCKHÉe
